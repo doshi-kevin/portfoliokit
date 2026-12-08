@@ -25,22 +25,22 @@ FIG = os.path.join(ROOT, "examples", "output")
 OUT = os.path.join(ROOT, "deliverables")
 os.makedirs(OUT, exist_ok=True)
 
-TEAM = ["[Member 1 Name]", "[Member 2 Name]", "[Member 3 Name]", "[Member 4 Name]"]
+TEAM = ["Kevin Doshi", "Sanjavan Ghodasara", "Smit Vaishnav"]
 COURSE = "FE 520 - Introduction to Python for Financial Applications"
 TERM = "Fall 2025"
 
 ROLES = [
-    (TEAM[0], "Data & robustness lead",
-     "data.py, validation.py, exceptions.py - yfinance download with retries, CSV I/O, data cleaning, "
-     "synthetic data generator, shared validators and the exception hierarchy."),
-    (TEAM[1], "Technical analysis & strategy lead",
-     "indicators.py, backtest.py - SMA/EMA/RSI/MACD/Bollinger, crossover signals, trend summary, "
-     "backtest engine with costs and no look-ahead bias, three built-in strategies."),
-    (TEAM[2], "Risk & portfolio lead",
-     "risk.py, portfolio.py - return/risk metrics, VaR/CVaR, beta/alpha, Portfolio class, Monte Carlo "
-     "efficient frontier, optimizers, risk contribution, rebalancing simulation."),
-    (TEAM[3], "Visualization, QA & documentation lead",
-     "visualization.py, tests/ (67 unit tests), examples/, README and API reference, report and slides."),
+    (TEAM[0], "Data, robustness & risk lead",
+     "data.py, validation.py, exceptions.py, risk.py - yfinance download with retries, CSV I/O, data "
+     "cleaning, synthetic data generator, shared validators, exception hierarchy, return/risk metrics, "
+     "VaR/CVaR, beta/alpha and the performance summary."),
+    (TEAM[1], "Technical analysis, strategy & visualization lead",
+     "indicators.py, backtest.py, visualization.py - SMA/EMA/RSI/MACD/Bollinger, crossover signals, "
+     "trend summary, backtest engine with costs and no look-ahead bias, three built-in strategies, "
+     "and all 9 matplotlib charts."),
+    (TEAM[2], "Portfolio, QA & documentation lead",
+     "portfolio.py, tests/, examples/, docs - Portfolio class, Monte Carlo efficient frontier, optimizers, "
+     "risk contribution, rebalancing simulation, 67 unit tests, 6 example scripts, README and API reference."),
 ]
 
 MODULES = [

@@ -286,10 +286,9 @@ pyproject.toml           packaging metadata
 
 | Member | Responsibility |
 |---|---|
-| Member 1 – *[Name]* | `data.py`, `validation.py`, `exceptions.py`: data pipeline and the error-handling framework |
-| Member 2 – *[Name]* | `indicators.py`, `backtest.py`: technical analysis and strategy engine |
-| Member 3 – *[Name]* | `risk.py`, `portfolio.py`: risk metrics and portfolio optimization |
-| Member 4 – *[Name]* | `visualization.py`, test suite, examples, documentation |
+| Kevin Doshi | `data.py`, `validation.py`, `exceptions.py`, `risk.py`: data pipeline, error-handling framework, risk metrics |
+| Sanjavan Ghodasara | `indicators.py`, `backtest.py`, `visualization.py`: technical analysis, strategy engine, charts |
+| Smit Vaishnav | `portfolio.py`, test suite, examples, documentation: portfolio optimization and quality assurance |
 
 ## 9. Disclaimer
 

@@ -9,7 +9,7 @@ description = "Stock portfolio risk & strategy analytics: data, indicators, risk
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "FE 520 Final Project Team" }]
+authors = [{ name = "Kevin Doshi" }, { name = "Sanjavan Ghodasara" }, { name = "Smit Vaishnav" }]
 keywords = ["finance", "portfolio", "risk", "technical-analysis", "backtesting", "education"]
 dependencies = [
     "pandas>=1.5",
