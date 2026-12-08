@@ -27,7 +27,7 @@ os.makedirs(OUT, exist_ok=True)
 
 TEAM = ["Kevin Doshi", "Sanjavan Ghodasara", "Smit Vaishnav"]
 COURSE = "FE 520 - Introduction to Python for Financial Applications"
-TERM = "Fall 2025"
+TERM = "Fall 2026"
 
 ROLES = [
     (TEAM[0], "Data, robustness & risk lead",
@@ -735,7 +735,7 @@ Alpha (annual)     0.020  0.101   0.186   0.000
                "star, the max-Sharpe portfolio, earns the same 20% return with 14.5% volatility instead of "
                "19.3%, raising the Sharpe ratio from 0.83 to 1.12.")
     _image(s, "04_frontier.png", PI(0.4), PI(1.25), h=PI(5.6))
-    _bullet_box(s, PI(9.0), PI(1.4), PI(4.1), PI(5.5), [
+    _bullet_box(s, PI(9.5), PI(1.4), PI(3.6), PI(5.5), [
         "Current|30/30 AAPL/MSFT + 4 x 10%",
         "|return 20.1%, vol 19.3%, Sharpe 0.83",
         "Max-Sharpe ★|return 20.2%, vol 14.5%, Sharpe 1.12",
