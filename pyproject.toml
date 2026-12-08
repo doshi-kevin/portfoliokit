@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portfoliokit"
+version = "1.0.0"
+description = "Stock portfolio risk & strategy analytics: data, indicators, risk metrics, optimization, backtesting and charts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "FE 520 Final Project Team" }]
+keywords = ["finance", "portfolio", "risk", "technical-analysis", "backtesting", "education"]
+dependencies = [
+    "pandas>=1.5",
+    "numpy>=1.23",
+    "matplotlib>=3.6",
+    "yfinance>=0.2.30",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Education",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[tool.setuptools]
+packages = ["portfoliokit"]
