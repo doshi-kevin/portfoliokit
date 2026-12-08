@@ -294,4 +294,4 @@ pyproject.toml           packaging metadata
 
 This package is for education only. It is not investment advice. Past performance, and especially backtested performance, does not guarantee future results.
 
-License: MIT
+License: [MIT](LICENSE).
