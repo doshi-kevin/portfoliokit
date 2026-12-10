@@ -276,7 +276,7 @@ portfoliokit/            the package
 tests/                   unit tests (unittest)
 examples/                runnable use-case scripts
 docs/API_REFERENCE.md    every public function and parameter
-deliverables/            proposal, final report, presentation
+deliverables/            proposal, final report, presentation, presentation video
 pyproject.toml           packaging metadata
 ```
 
